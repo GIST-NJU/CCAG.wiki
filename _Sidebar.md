@@ -1,9 +1,9 @@
-### Implementations
+## Implementations
 
 * [Generation Algorithm](https://github.com/GIST-NJU/CCAG/wiki/Implementation-of-Generation-Algorithm)
 * [Constraint Handler](https://github.com/GIST-NJU/CCAG/wiki/Implementation-of-Constraint-Handler)
 
-### Results
+## Results
 
 * [AETG](https://github.com/GIST-NJU/CCAG/wiki/Detailed-Results-of-AETG)
 * [DDA](https://github.com/GIST-NJU/CCAG/wiki/Detailed-Results-of-DDA)
