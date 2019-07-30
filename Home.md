@@ -5,7 +5,7 @@ The following two pages provide detailed explanations on the implementation of t
 1. [How to implement a constrained covering array generation algorithm](https://github.com/GIST-NJU/CCAG/wiki/Implementation-of-Generation-Algorithm)
 2. [How to implement a constraint handler](https://github.com/GIST-NJU/CCAG/wiki/Implementation-of-Constraint-Handler)
 
-### The Detailed Experimental Results
+### Experimental Results
 
 The following pages provide detailed results (including test suite size, computational cost, and proportion of faults detected) obtained from different constraint handlers for each covering array generation algorithms:
 
