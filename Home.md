@@ -7,7 +7,7 @@ The following two pages provide detailed explanations on the implementation of t
 
 ### Experimental Results
 
-The following pages provide detailed results (including test suite size, computational cost, and proportion of faults detected) obtained from different constraint handlers for each covering array generation algorithms:
+The following pages provide detailed results (including test suite size, computational cost, and proportion of failures detected) obtained from different constraint handlers for each covering array generation algorithms:
 
 1. [AETG](https://github.com/GIST-NJU/CCAG/wiki/Detailed-Results-of-AETG)
 2. [DDA](https://github.com/GIST-NJU/CCAG/wiki/Detailed-Results-of-DDA)
